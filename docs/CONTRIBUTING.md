@@ -29,7 +29,7 @@ zizmor --persona auditor --offline .github
 | :--- | :--- | :--- |
 | `decide` | Compares the cask with the latest release of playdqmj1-client, refuses an older one | Read |
 | `write` | Admits both disk images, then writes the cask | Read |
-| `commit` | Commits the cask to a branch, starts `ci.yml` and `dependencies.yml` on it, waits, then advances `main` | Write |
+| `commit` | Commits the cask to a branch, starts `ci.yml` and `dependencies.yml` on it, waits, states their results on the commit, then advances `main` | Write |
 
 `admit-release.sh` admits a disk image only if `SHA256SUMS` is signed by the release key, its checksum is exact and its attestation names `release.yml` of playdqmj1-client at the same tag. `ci.yml` admits it again and installs it on both architectures.
 
