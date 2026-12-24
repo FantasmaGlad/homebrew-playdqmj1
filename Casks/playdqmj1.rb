@@ -7,7 +7,7 @@ cask "playdqmj1" do
 
   url "https://github.com/FantasmaGlad/playdqmj1-client/releases/download/v#{version}/playdqmj1-macos-#{arch}.dmg"
   name "PlayDQMJ1"
-  desc "Client for Dragon Quest Monsters: Joker"
+  desc "Viewer for the models and music of Dragon Quest Monsters: Joker"
   homepage "https://play.dqmj1.wiki/"
 
   livecheck do
@@ -22,6 +22,8 @@ cask "playdqmj1" do
   zap trash: "~/Library/Application Support/wiki.dqmj1.PlayDQMJ1"
 
   caveats <<~EOS
+    No battle can be played yet.
+
     PlayDQMJ1 needs macOS 14.2 or later.
 
     It carries no Apple signature, so macOS refuses the first launch of each version.
