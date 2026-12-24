@@ -51,7 +51,7 @@ check_installed "$OLDER"
 
 cp "$root/Casks/playdqmj1.rb" "$tapped"
 brew style --cask "$CASK"
-brew audit --cask --online --except=livecheck_version "$CASK"
+brew audit --cask --online "$CASK"
 brew upgrade --cask "$CASK"
 allow_launch
 check_installed "$version"

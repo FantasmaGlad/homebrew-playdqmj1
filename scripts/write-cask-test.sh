@@ -42,6 +42,7 @@ check "the application" holds '  app "PlayDQMJ1.app"'
 check "the command" holds '  binary "#{appdir}/PlayDQMJ1.app/Contents/MacOS/playdqmj1"'
 check "the oldest macOS" holds '  depends_on macos: :sonoma'
 check "the settings that zap removes" holds '  zap trash: "~/Library/Application Support/wiki.dqmj1.PlayDQMJ1"'
+check "the versions are followed by the robot alone" holds '    skip "This tap follows the published releases by itself"'
 check "the quarantine stays" test -z "$(grep -iE 'xattr|quarantine|postflight|preflight' <<< "$output")"
 for tag in 1.2.3 v1.2 'v1.2.3"' v1.2.3-rc.1; do
   run "$tag"
