@@ -1,9 +1,9 @@
 cask "playdqmj1" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.1"
-  sha256 arm:   "fb32bae722eea1c2b2831c8fe9cbb6b8662758cd0492383db5cfd5c7a3f5808f",
-         intel: "62bfc8b7bc0b1f1a6c4975098a196382f26d361650625a39fe38fd93ca2bc590"
+  version "0.1.2"
+  sha256 arm:   "28fa2c140417955d417de9b3490bbc33f2be3b573f18e45a34f34aae2448b28f",
+         intel: "0bd333b73d363a78ee34dd64c25c84e17c3a861dc2aa70bb0f174ed3ab9c9841"
 
   url "https://github.com/FantasmaGlad/playdqmj1-client/releases/download/v#{version}/playdqmj1-macos-#{arch}.dmg"
   name "PlayDQMJ1"
