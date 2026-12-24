@@ -33,6 +33,10 @@ cask "playdqmj1" do
   desc "Client for Dragon Quest Monsters: Joker"
   homepage "https://play.dqmj1.wiki/"
 
+  livecheck do
+    skip "This tap follows the published releases by itself"
+  end
+
   depends_on macos: :sonoma
 
   app "PlayDQMJ1.app"
