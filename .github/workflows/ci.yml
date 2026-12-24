@@ -60,6 +60,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Install, update and remove the cask
+        env:
+          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
         run: scripts/try-cask.sh
 
   workflow-lint:
