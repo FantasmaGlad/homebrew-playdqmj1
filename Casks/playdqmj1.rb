@@ -7,7 +7,7 @@ cask "playdqmj1" do
 
   url "https://github.com/FantasmaGlad/playdqmj1-client/releases/download/v#{version}/playdqmj1-macos-#{arch}.dmg"
   name "PlayDQMJ1"
-  desc "Viewer for the models and music of Dragon Quest Monsters: Joker"
+  desc "Viewer for the models and music of Dragon Quest Monsters Joker"
   homepage "https://play.dqmj1.wiki/"
 
   livecheck do
