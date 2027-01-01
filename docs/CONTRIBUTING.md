@@ -2,7 +2,7 @@
 
 The rules are those of PlayDQMJ1: [FantasmaGlad/playdqmj1-client, CONTRIBUTING.md](https://github.com/FantasmaGlad/playdqmj1-client/blob/main/docs/CONTRIBUTING.md). Contributions are accepted under the [MIT license](../LICENSE). Vulnerabilities: [SECURITY.md](SECURITY.md).
 
-`Casks/playdqmj1.rb` is written by `scripts/write-cask.sh`: a change of the cask is a change of this script, followed by `scripts/admit-cask.sh v0.1.1` with the current version.
+`Casks/playdqmj1.rb` is written by `scripts/write-cask.sh`: a change of the cask is a change of this script, followed by `scripts/admit-cask.sh "v$(scripts/version.sh)"`.
 
 The checks a pull request must pass here, with [gh](https://cli.github.com) signed in, GnuPG, `jq` and the tools of `ci.yml` installed:
 
